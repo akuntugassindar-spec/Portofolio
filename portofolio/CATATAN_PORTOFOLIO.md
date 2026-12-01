@@ -57,6 +57,19 @@ Sesuai kriteria penilaian UAS (**Portofolio Pribadi → Blog & Jobdesc**), berik
    - **Database:** MySQL, MariaDB, SQLite
    - **Desain &amp; Tools:** Figma, Canva, VS Code, Git, GitHub
 
+### D. Sertifikat &amp; Pelatihan Akademik
+
+1. **Dasar Pemrograman C++ untuk Pemula &amp; Implementasi Board Microcontroller (Robotics)** — *HIMATIKA UNSIA (8 JPL)*
+   <p>
+     <img src="code/assets/img/sertifikat-himatika-unsia-1.png" alt="Sertifikat HIMATIKA UNSIA - Halaman 1" width="260" />
+     <img src="code/assets/img/sertifikat-himatika-unsia-2.png" alt="Sertifikat HIMATIKA UNSIA - Halaman 2" width="260" />
+   </p>
+
+2. **Belajar Pemrograman Dasar C++** — *Dunia Coding*
+   <p>
+     <img src="code/assets/img/sertifikat-dunia-coding-cpp.png" alt="E-Sertifikat Dunia Coding - Dasar C++" width="260" />
+   </p>
+
 ---
 
 ## 2. Bagian Non-Akademik (Prestasi, Kegiatan &amp; Pengalaman)
