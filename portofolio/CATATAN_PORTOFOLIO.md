@@ -70,6 +70,11 @@ Sesuai kriteria penilaian UAS (**Portofolio Pribadi → Blog & Jobdesc**), berik
      <img src="code/assets/img/sertifikat-dunia-coding-cpp.png" alt="E-Sertifikat Dunia Coding - Dasar C++" width="260" />
    </p>
 
+3. **Google Cloud Computing Foundations Certificate** — *Google Cloud (Credly)*
+   <p>
+     <img src="code/assets/img/badge-credly.png" alt="Google Cloud Computing Foundations Certificate" width="260" />
+   </p>
+
 ---
 
 ## 2. Bagian Non-Akademik (Prestasi, Kegiatan &amp; Pengalaman)
