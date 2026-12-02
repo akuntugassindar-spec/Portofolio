@@ -34,7 +34,7 @@ Sesuai kriteria penilaian UAS (**Portofolio Pribadi → Blog & Jobdesc**), berik
 | Semester | Mata Kuliah | Jenis | Tautan Blog | YouTube |
 |---|---|---|---|---|
 | 1 | **Agama** | Blog Pribadi | [tugasagamasindarfelixsihole.wordpress.com](https://tugasagamasindarfelixsihole.wordpress.com/) | [Tonton](https://youtu.be/fnVkoIUTAbA?si=yoUrjjo2d3V5_WHe) |
-| 2 | **Pancasila** | Blog Kelompok &amp; Portofolio | [tugaskelompokpancasila.wordpress.com/portofolio-pancasila](https://tugaskelompokpancasila.wordpress.com/portofolio-pancasila/) | [Tonton](https://youtu.be/MToC7Hp4ZPQ?si=SM15yngVq0U-W5x1) |
+| 2 | **Pancasila** | Blog Kelompok &amp; Portofolio *(Videografis: merekam animasi gerakan anggota kelompok serta mengedit audio &amp; video)* | [tugaskelompokpancasila.wordpress.com/portofolio-pancasila](https://tugaskelompokpancasila.wordpress.com/portofolio-pancasila/) | [Tonton](https://youtu.be/MToC7Hp4ZPQ?si=SM15yngVq0U-W5x1) |
 | 3 | **Kewarganegaraan** | Blog Kelompok 4 | [daffaabdurrasyidblog.wordpress.com/.../kewarganegaraankel4](https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/) | [Videografi](https://youtu.be/iYE9_achieo?si=NIXJvUxqmjDUd6zz) · [Podcast](https://youtu.be/z9G19uK8AYw?si=QpU_J1T8sOviP9jj) |
 
 > *Catatan: Refleksi pembelajaran tersedia langsung di masing-masing blog WordPress di atas.*
