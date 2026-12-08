@@ -86,9 +86,7 @@ Sesuai kriteria penilaian UAS (**Portofolio Pribadi → Blog & Jobdesc**), berik
 - **Deskripsi:** Mengikuti malam keakraban (makrab) mahasiswa Informatika yang dikemas dalam bentuk bootcamp untuk mempererat hubungan antar mahasiswa dan pengurus HIMTIKA serta membangun solidaritas dan kepemimpinan.
 
 <p>
-  <img src="code/assets/img/bootcamp-genesis-1.png" alt="Bootcamp Genesis 1.0 - 1" width="240" />
-  <img src="code/assets/img/bootcamp-genesis-2.png" alt="Bootcamp Genesis 1.0 - 2" width="240" />
-  <img src="code/assets/img/bootcamp-genesis-3.png" alt="Bootcamp Genesis 1.0 - 3" width="240" />
+  <img src="code/assets/img/bootcamp-genesis-1.png" alt="Bootcamp Genesis 1.0" width="320" />
 </p>
 
 ### B. Indocomtech 2025 (Pameran Teknologi Nasional)
