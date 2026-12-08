@@ -93,7 +93,9 @@ Sesuai kriteria penilaian UAS (**Portofolio Pribadi → Blog & Jobdesc**), berik
 - **Tanggal &amp; Lokasi:** 23 – 26 Oktober 2025 · ICE BSD, Tangerang
 - **Peran:** Pengunjung / Peserta
 - **Deskripsi:** Mengobservasi langsung perkembangan teknologi industri terkini, antara lain:
-  - **Finex:** Tool cerdas untuk membantu pengambilan keputusan finansial tepat waktu.
+  - **Finex:**
+  \
+   Tool cerdas untuk membantu pengambilan keputusan finansial tepat waktu.
   - **PT Leyun Cloud Asia (Booth 83):** Layanan *cloud* serta proteksi website dan aplikasi dari ancaman siber.
   - **EZScreen:** Layar/panel interaktif pintar untuk pembelajaran dan presentasi kolaboratif.
 
@@ -113,6 +115,8 @@ Portofolio Kewarganegaraan/
 └── portofolio/
     ├── CATATAN_PORTOFOLIO.md
     └── code/
+    \
+    
         ├── index.html
         ├── style.css
         ├── script.js
